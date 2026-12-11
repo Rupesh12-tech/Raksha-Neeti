@@ -3,3 +3,4 @@ pandas
 deep-translator
 scikit-learn
 google-genai>=1.50
+SpeechRecognition
