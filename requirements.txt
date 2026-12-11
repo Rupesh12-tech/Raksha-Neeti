@@ -1,0 +1,5 @@
+streamlit>=1.40
+pandas
+deep-translator
+scikit-learn
+google-genai>=1.50
